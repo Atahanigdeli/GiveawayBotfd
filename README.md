@@ -1,0 +1,2 @@
+# GiveawayBotfd
+GiveawayBot
